@@ -49,6 +49,14 @@
   },
   {
     "os": "iOS",
+    "version": "18.7.12",
+    "build": "22H390",
+    "released": "2026-11-09",
+    "kind": "patch",
+    "first_seen": "2026-11-09T19:18:30.301226+00:00"
+  },
+  {
+    "os": "iOS",
     "version": "18.7.7",
     "build": "22H333",
     "released": "2026-03-24",
@@ -177,6 +185,14 @@
   },
   {
     "os": "iOS",
+    "version": "26.7.3",
+    "build": "23H131",
+    "released": "2026-11-09",
+    "kind": "patch",
+    "first_seen": "2026-11-09T19:18:31.054917+00:00"
+  },
+  {
+    "os": "iOS",
     "version": "27.0",
     "build": "24A427",
     "released": "2026-09-18",
@@ -248,6 +264,22 @@
     "first_seen": "2026-10-27T00:29:49.222364+00:00"
   },
   {
+    "os": "iOS",
+    "version": "27.2.1",
+    "build": "24B156",
+    "released": "2026-11-09",
+    "kind": "patch",
+    "first_seen": "2026-11-09T19:18:31.640443+00:00"
+  },
+  {
+    "os": "iOS",
+    "version": "27.2.1",
+    "build": "24B91034",
+    "released": "2026-11-09",
+    "kind": "patch",
+    "first_seen": "2026-11-09T19:18:32.475632+00:00"
+  },
+  {
     "os": "iPadOS",
     "version": "15.8.8",
     "build": "19H422",
@@ -286,6 +318,14 @@
     "released": "2026-10-26",
     "kind": "patch",
     "first_seen": "2026-10-27T00:29:50.137308+00:00"
+  },
+  {
+    "os": "iPadOS",
+    "version": "18.7.12",
+    "build": "22H390",
+    "released": "2026-11-09",
+    "kind": "patch",
+    "first_seen": "2026-11-09T19:18:33.023513+00:00"
   },
   {
     "os": "iPadOS",
@@ -409,6 +449,14 @@
   },
   {
     "os": "iPadOS",
+    "version": "26.7.3",
+    "build": "23H131",
+    "released": "2026-11-09",
+    "kind": "patch",
+    "first_seen": "2026-11-09T19:18:33.270449+00:00"
+  },
+  {
+    "os": "iPadOS",
     "version": "27.0",
     "build": "24A437",
     "released": "2026-09-14",
@@ -446,6 +494,22 @@
     "released": "2026-10-26",
     "kind": "upcoming",
     "first_seen": "2026-10-27T00:29:44.167623+00:00"
+  },
+  {
+    "os": "iPadOS",
+    "version": "27.2.1",
+    "build": "24B156",
+    "released": "2026-11-09",
+    "kind": "patch",
+    "first_seen": "2026-11-09T19:18:33.554559+00:00"
+  },
+  {
+    "os": "iPadOS",
+    "version": "27.2.1",
+    "build": "24B8156",
+    "released": "2026-11-09",
+    "kind": "patch",
+    "first_seen": "2026-11-09T19:18:33.781727+00:00"
   },
   {
     "os": "tvOS",
@@ -1041,6 +1105,14 @@
   },
   {
     "os": "watchOS",
+    "version": "26.6.1",
+    "build": "23U95",
+    "released": "2026-11-09",
+    "kind": "patch",
+    "first_seen": "2026-11-09T19:13:00.852591+00:00"
+  },
+  {
+    "os": "watchOS",
     "version": "27.0",
     "build": "24R359",
     "released": "2026-09-18",
@@ -1070,6 +1142,14 @@
     "released": "2026-10-26",
     "kind": "minor",
     "first_seen": "2026-10-27T00:29:52.647591+00:00"
+  },
+  {
+    "os": "watchOS",
+    "version": "27.2.1",
+    "build": "24S132",
+    "released": "2026-11-09",
+    "kind": "patch",
+    "first_seen": "2026-11-09T19:13:01.893276+00:00"
   },
   {
     "os": "watchOS",
